@@ -139,9 +139,6 @@ certifications:
 - B.Tech Computer Science & Engineering, Mahindra University, India *(Jun 2023)*
 </details>
 
-## └──📂 Activity
-
-<img width="100%" alt="Dheeraj Piduru's contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=DheerajPiduru52&theme=github-compact&hide_border=true&custom_title=Dheeraj%20Piduru%27s%20Contribution%20Graph&bg_color=0d1117&color=2FF5D6&line=2FF5D6&point=FFB84A&area=true&area_color=2FF5D6" />
 
 <p align="center">
   <em>Open to collaborating on Generative AI, agentic AI, and data engineering projects.</em>
