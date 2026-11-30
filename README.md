@@ -122,21 +122,21 @@ certifications:
 <details>
   <summary><h2>├──📂 Experience</h2></summary>
 
-**AI Engineer, Community Dreams Foundation** *(Feb 2026 – Present)*
+**Software Engineer, Community Dreams Foundation** *(Feb 2026 – Present)*
 - Built a RAG application (LangGraph + OpenAI API + FAISS) indexing 50+ internal program documents, reaching ~85% grounded-response accuracy across 30 evaluation questions
 - Developed LangGraph agentic workflows with 3 tool integrations, reducing manual handling by ~20%
 - Integrated a SQLite-backed conversational assistant for program records, cutting lookup time from ~6 min to under 2 min
 - Added Pydantic validation, Zapier automation, and conversation memory, reducing malformed tool/API responses by ~20%
 
-**Data Engineer, Accenture** *(May 2021 – Oct 2023)*
+**Software Engineer, Accenture** *(May 2021 – Oct 2023)*
 - Built ingestion, transformation, and migration pipelines (Azure Data Factory, ADLS, PySpark, SQL) processing 1M+ records per run
 - Implemented Medallion architecture (Bronze/Silver/Gold), reducing failed data-quality checks by ~25%
 - Developed FastAPI REST APIs, cutting recurring manual data-extraction requests by ~35%
 - Prototyped a RAG document Q&A solution (Azure OpenAI + Azure Cognitive Search), reaching ~80% relevant retrieval across 50 test questions
 
 **Education**
-- M.S. Business Analytics & Artificial Intelligence, University of Texas at Dallas *(Dec 2025)*
-- B.Tech Computer Science & Engineering, Mahindra University, India *(Jun 2023)*
+- M.S. Business Analytics & Artificial Intelligence, University of Texas at Dallas 
+- B.Tech Computer Science & Engineering, Mahindra University, India 
 </details>
 
 
