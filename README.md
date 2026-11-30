@@ -23,8 +23,8 @@
 
 ```yaml
 name: Dheeraj Rahul Reddy Piduru
-role: AI Engineer @ Community Dreams Foundation
-previously: Data Engineer @ Accenture
+role: Software Engineer @ Community Dreams Foundation
+previously: Software Engineer @ Accenture
 location: Dallas, TX
 education: M.S. Business Analytics & AI, UT Dallas
 focus:
