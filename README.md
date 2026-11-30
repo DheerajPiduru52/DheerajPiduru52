@@ -123,10 +123,10 @@ certifications:
   <summary><h2>├──📂 Experience</h2></summary>
 
 **Software Engineer, Community Dreams Foundation** *(Feb 2026 – Present)*
-- Built a RAG application (LangGraph + OpenAI API + FAISS) indexing 50+ internal program documents, reaching ~85% grounded-response accuracy across 30 evaluation questions
-- Developed LangGraph agentic workflows with 3 tool integrations, reducing manual handling by ~20%
-- Integrated a SQLite-backed conversational assistant for program records, cutting lookup time from ~6 min to under 2 min
-- Added Pydantic validation, Zapier automation, and conversation memory, reducing malformed tool/API responses by ~20%
+- Built an OCR document-processing pipeline in Python with Tesseract OCR and OpenCV that extracts text from 1,000+ scanned PDF and image documents and converts the unstructured content into structured JSON.
+- Developed preprocessing and parsing (PyMuPDF, regex) for noisy scans, varying layouts, and multi-page documents, improving text-extraction accuracy by ~25%.
+- Mapped the output to predefined JSON schemas with validation checks, reducing malformed or incomplete records by ~30%, and automated ingestion end to end, cutting manual data entry by ~40%.
+- Implemented CI/CD pipelines with Git and Azure DevOps to automate testing and deployment of the pipeline.
 
 **Software Engineer, Accenture** *(May 2021 – Oct 2023)*
 - Built ingestion, transformation, and migration pipelines (Azure Data Factory, ADLS, PySpark, SQL) processing 1M+ records per run
