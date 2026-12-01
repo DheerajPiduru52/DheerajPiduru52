@@ -128,7 +128,7 @@ certifications:
 - Mapped the output to predefined JSON schemas with validation checks, reducing malformed or incomplete records by ~30%, and automated ingestion end to end, cutting manual data entry by ~40%.
 - Implemented CI/CD pipelines with Git and Azure DevOps to automate testing and deployment of the pipeline.
 
-**Software Engineer, Accenture** *(May 2021 – Oct 2023)*
+**Software Engineer, Accenture** *(Jan 2021 – Nov 2023)*
 - Built ingestion, transformation, and migration pipelines (Azure Data Factory, ADLS, PySpark, SQL) processing 1M+ records per run
 - Implemented Medallion architecture (Bronze/Silver/Gold), reducing failed data-quality checks by ~25%
 - Developed FastAPI REST APIs, cutting recurring manual data-extraction requests by ~35%
