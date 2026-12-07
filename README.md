@@ -39,7 +39,7 @@ certifications:
 <details open>
   <summary><h2>├──📂 Stack</h2></summary>
 
-  <h3>🐍 Languages and Querying</h3>
+  <h3>Languages and Querying</h3>
 
   <table>
     <tr>
@@ -50,7 +50,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>🧠 Generative AI and RAG</h3>
+  <h3>Generative AI and RAG</h3>
 
   <table>
     <tr>
@@ -65,7 +65,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>🤖 Agentic AI</h3>
+  <h3>Agentic AI</h3>
 
   <table>
     <tr>
@@ -78,7 +78,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>📈 Evaluation and Monitoring</h3>
+  <h3>Evaluation and Monitoring</h3>
 
   <table>
     <tr>
@@ -89,7 +89,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>🗄️ Microsoft Fabric and Data</h3>
+  <h3>Microsoft Fabric and Data</h3>
 
   <table>
     <tr>
@@ -105,7 +105,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>🧪 Machine Learning</h3>
+  <h3>Machine Learning</h3>
 
   <table>
     <tr>
@@ -116,7 +116,7 @@ certifications:
     </tr>
   </table>
 
-  <h3>🛠️ Development and Integration</h3>
+  <h3>Development and Integration</h3>
 
   <table>
     <tr>
